@@ -2,7 +2,6 @@ import gradio as gr
 import os
 from openai import OpenAI
 import time
-import markdown
 
 def solve_competitive_problem(problem_statement, language_choice, api_key):
     """
